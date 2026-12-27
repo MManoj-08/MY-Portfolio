@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="M Manoj, final-year AI and Machine Learning student in Bengaluru. Projects in computer vision, biomedical signals and multi-agent systems." />
+  
+  <title>M Manoj — Portfolio</title>
+
+  <!-- Google Fonts — Inter for clean modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Our Stylesheet -->
+  <link rel="stylesheet" href="style.css?v=4" />
+</head>
+<body>
+
+  <!-- ============================== -->
+  <!-- PRELOADER — Shows while loading -->
+  <!-- ============================== -->
+  <div id="preloader" aria-hidden="true">
+    <div class="intro-half intro-half-a"></div>
+    <div class="intro-half intro-half-b"></div>
+    <div class="intro-text">
+      <div class="intro-word"><span style="--i:0">H</span><span style="--i:1">E</span><span style="--i:2">L</span><span style="--i:3">L</span><span style="--i:4">O</span></div>
+      <div class="intro-word intro-word-2"><span style="--i:5">W</span><span style="--i:6">O</span><span style="--i:7">R</span><span style="--i:8">L</span><span style="--i:9">D</span></div>
+      <div class="intro-line"></div>
+    </div>
+  </div>
+
+  <!-- ============================== -->
+  <!-- CUSTOM CURSOR (desktop only) -->
+  <!-- ============================== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ============================== -->
+  <!-- NAVIGATION BAR -->
+  <!-- ============================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo / Name -->
+      <a href="#hero" class="nav-logo" id="navLogo">
+        <span class="nav-logo-text"></span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <!-- Theme Toggle -->
+      <button class="theme-toggle" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode">
+        <svg class="theme-icon sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="5"/>
+          <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+        </svg>
+        <svg class="theme-icon moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+
+      <!-- Mobile Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-nav-links" id="mobileNavLinks"></ul>
+  </div>
+
+  <!-- ============================== -->
+  <!-- HERO SECTION -->
+  <!-- ============================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes" aria-hidden="true">
+      <div class="hero-image"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">
+        <span class="hero-wave">👋</span> Hey, I'm
+      </p>
+      <h1 class="hero-name" id="heroName"></h1>
+      <p class="hero-tagline" id="heroTagline"></p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" id="heroBtn">
+          <span>View My Work</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17L17 7M17 7H7M17 7v10"/>
+          </svg>
+        </a>
+        <a class="btn btn-outline" id="resumeBtn" download>Download Resume</a>
+        <a href="#contact" class="btn btn-outline">Let's Talk</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- ABOUT SECTION -->
+  <!-- ============================== -->
+  <section class="section about-section" id="about">
+    <div class="section-container">
+      <div class="section-label reveal-up">
+        <span class="section-number">01</span>
+        <span class="section-title-small">ABOUT ME</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal-up">
+          <h2 class="section-heading">
+            A little bit<br/><span class="accent-text">about myself.</span>
+          </h2>
+          <p class="about-description" id="aboutDescription"></p>
+        </div>
+        <div class="about-highlights reveal-up" id="aboutHighlights">
+          <!-- Filled by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- MARQUEE DIVIDER -->
+  <!-- ============================== -->
+  <div class="marquee-container">
+    <div class="marquee-track">
+      <div class="marquee-content" id="marqueeContent">
+        <!-- Filled by JS with skill names -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================== -->
+  <!-- SKILLS SECTION -->
+  <!-- ============================== -->
+  <section class="section skills-section" id="skills">
+    <div class="section-container">
+      <div class="section-label reveal-up">
+        <span class="section-number">02</span>
+        <span class="section-title-small">SKILLS</span>
+      </div>
+      <h2 class="section-heading reveal-up">
+        Technologies I<br/><span class="accent-text">work with.</span>
+      </h2>
+      <p class="skills-hint reveal-up">Hover or tap a category to explore it.</p>
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- EXPERIENCE SECTION -->
+  <!-- ============================== -->
+  <section class="section education-section" id="experience">
+    <div class="section-container">
+      <div class="section-label reveal-up">
+        <span class="section-number">03</span>
+        <span class="section-title-small">EXPERIENCE</span>
+      </div>
+      <h2 class="section-heading reveal-up">
+        Where I've<br/><span class="accent-text">worked.</span>
+      </h2>
+      <div class="education-timeline" id="experienceTimeline">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- PROJECTS SECTION -->
+  <!-- ============================== -->
+  <section class="section projects-section" id="projects">
+    <div class="section-container">
+      <div class="section-label reveal-up">
+        <span class="section-number">04</span>
+        <span class="section-title-small">PROJECTS</span>
+      </div>
+      <h2 class="section-heading reveal-up">
+        Things I've<br/><span class="accent-text">built.</span>
+      </h2>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- CONTACT SECTION -->
+  <!-- ============================== -->
+  <section class="section contact-section" id="contact">
+    <div class="section-container">
+      <div class="section-label reveal-up">
+        <span class="section-number">05</span>
+        <span class="section-title-small">CONTACT</span>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-panel reveal-up">
+          <span class="contact-circle" aria-hidden="true"></span>
+          <h2 class="contact-title">Let's work together.</h2>
+          <p class="contact-lead">
+            I'm open to software, full-stack, data and AI/ML roles. If you're hiring or want to talk about a project, email me.
+          </p>
+          <div class="contact-actions">
+            <a class="contact-mail" id="contactEmail" href="">
+              <span class="contact-email-text"></span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M7 17L17 7M17 7H7M17 7v10"/>
+              </svg>
+            </a>
+            <button class="contact-copy" id="copyEmail" type="button" aria-live="polite">Copy email</button>
+          </div>
+          <div class="contact-logos" id="socialLinks"><!-- Filled by JS --></div>
+        </div>
+        <form class="contact-form reveal-up" id="contactForm" novalidate>
+          <h3 class="contact-form-title">Send a message</h3>
+          <div class="field">
+            <label for="cfName">Name</label>
+            <input id="cfName" name="name" type="text" autocomplete="name" maxlength="100" required />
+            <p class="field-error" id="cfNameError"></p>
+          </div>
+          <div class="field">
+            <label for="cfEmail">Email</label>
+            <input id="cfEmail" name="email" type="email" autocomplete="email" maxlength="200" required />
+            <p class="field-error" id="cfEmailError"></p>
+          </div>
+          <div class="field">
+            <label for="cfMessage">Message</label>
+            <textarea id="cfMessage" name="message" rows="4" maxlength="1500" required></textarea>
+            <p class="field-error" id="cfMessageError"></p>
+          </div>
+          <button class="btn btn-primary contact-send" id="cfSend" type="submit">Send message</button>
+          <p class="form-status" id="cfStatus" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== -->
+  <!-- FOOTER -->
+  <!-- ============================== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-text">
+        Designed & Built with <span class="footer-heart">♥</span> by <span id="footerName"></span>
+      </p>
+      <p class="footer-year" id="footerYear"></p>
+    </div>
+  </footer>
+
+  <!-- ============================== -->
+  <!-- SCRIPTS -->
+  <!-- ============================== -->
+  <!-- data.js MUST load before script.js -->
+  <script src="data.js?v=4"></script>
+  <script src="script.js?v=4"></script>
+
+</body>
+</html>
